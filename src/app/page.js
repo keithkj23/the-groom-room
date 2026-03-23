@@ -1,5 +1,10 @@
 import Link from "next/link";
 
+export const metadata = {
+  title: "The Groom Room | Premium Barbershop in Chicago",
+  description: "Chicago's premier barbershop. Expert fades, classic cuts, and hot towel shaves. Book your appointment online. Walk-ins welcome.",
+};
+
 const stats = [
   { value: "5+", label: "Years in Wicker Park" },
   { value: "10K+", label: "Cuts & Counting" },
